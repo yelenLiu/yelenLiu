@@ -1,22 +1,8 @@
 # Hi, I'm Yelen.
 
-I build and experiment with AI agents, developer tools, and independent software products.
+I'm a software developer exploring how AI agents work and building tools for developers.
 
-Currently exploring:
-- **AI Agents** — practical workflows for software development.
-- **Developer Tools** — tools that solve real engineering problems.
-- **Personal Knowledge** — turning AI conversations and everyday learning into portable knowledge.
+**[AI Notes](https://github.com/yelenLiu/ai-notes)** · 中文  
+My notes on AI, from source code deep dives and hands-on experiments to personal reflections.
 
-## Featured project
-
-### [Goal Mode Planner](https://github.com/yelenLiu/goal-mode-planner)
-
-A Codex skill for planning and validating complex software tasks before execution.
-
-## Work in progress
-
-**Personal Context** — an ongoing private experiment in building portable personal knowledge with GitHub and Markdown. Not a released product.
-
-## Connect
-
-[X / Twitter](https://x.com/yelen480820) · [GitHub](https://github.com/yelenLiu)
+[Find me on X](https://x.com/yelen480820)
