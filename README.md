@@ -1,8 +1,8 @@
-# Hi, I'm Yelen.
+# Hi, I'm Drift.
 
-I'm a software developer exploring how AI agents work and building tools for developers.
+Software developer exploring AI agents and building developer tools.
 
 **[AI Notes](https://github.com/yelenLiu/ai-notes)** · 中文  
 My notes on AI, from source code deep dives and hands-on experiments to personal reflections.
 
-[Find me on X](https://x.com/yelen480820)
+[X](https://x.com/yelen480820)
